@@ -1,1 +1,2 @@
-# Mercados-de-concentraci-n
+# Mercados-de-concentración
+A través de la creación de un mercado de concentración única, tendiente a modificar el sistema de comercialización de frutas y hortalizas para el abastecimiento de toda el área metropolitana. Además, la obra contará con cuatro cadenas ferroviarias de gran amplitud; playas de transferencia; dos estaciones de servicio para automotores; un gran centro administrativo de una superficie cubierta de 2 hectáreas; un edificio de seguridad y emergencia; otro de mantenimiento; un restaurante de 1.000 metros cuadrados de superficie.
